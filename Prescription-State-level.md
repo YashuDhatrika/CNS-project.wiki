@@ -50,11 +50,12 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 
 
 ## Dataset preview
-State	Year	State.ABBR	Prescribing.Rate
-Alabama	2006	AL	115.6
-Alabama	2007	AL	120.3
-Alabama	2008	AL	126.1
-Alabama	2009	AL	131.6
+|State|	Year|	State.ABBR|	Prescribing.Rate|
+| :---         |     :---:      | ---: | :---:      | 
+|Alabama|	2006|	AL|	115.6|
+|Alabama |	2007|	AL|	120.3|
+|Alabama|	2008|	AL|	126.1|
+|Alabama|	2009|	AL|	131.6|
 
 
 
