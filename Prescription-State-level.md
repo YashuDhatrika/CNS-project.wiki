@@ -1,5 +1,5 @@
 # Summary
-|Varaiable| Value	|
+|Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics: | Multivariate| 
 |Number of Instances:|613| 
@@ -16,7 +16,8 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |----------|----------------|
 |Year      | Year data information|
 |State     | State Name|
-|Prescribing.Rate  |prescribing rate
+|Prescribing.Rate  |Prescribing rate
 # Attribute Information:
+
 
 # Relevant Papers:
