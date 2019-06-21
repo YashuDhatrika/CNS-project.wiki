@@ -1,4 +1,6 @@
 # Summary
+||	|
+|----------|----------------|
 |Data Set Characteristics: | Multivariate| Number of Instances:|613| Area:|Social|
 |Attribute Characteristics:| Categorical, Float| Number of Attributes:|14|
 |Missing Values?:|Yes| Year range:|2006-2017|
