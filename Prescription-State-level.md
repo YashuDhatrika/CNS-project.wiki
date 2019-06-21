@@ -38,12 +38,16 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |75% |        91.600000 |
 |max |         146.900000 |
 ## Distribution of Variable State and State.ABBR
-      | State| State.ABBR|
-|----------|----------------|
+
+
+|  |  State| State.ABBR|
+| :---         |     :---:      | ---: |
 |count  |  612  |      612|
 |unique |   51  |       51|
 |top   |  Utah         MN|
 |freq  |    12     |    12|
+
+
 
 ## Dataset preview
 State	Year	State.ABBR	Prescribing.Rate
