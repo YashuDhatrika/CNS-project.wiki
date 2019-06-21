@@ -26,7 +26,7 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |State.ABBR      | Object|
 |Prescribing.Rate  | Float
 
-## Distribution of Variable Prescribing.Rate
+## Distribution of Variables
  |     |Prescribing.Rate|
 |----------|----------------|
 |count|        612.000000|
@@ -37,8 +37,6 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |50% |        77.200000 |
 |75% |        91.600000 |
 |max |         146.900000 |
-## Distribution of Variable State and State.ABBR
-
 
 |  |  State| State.ABBR|
 | :---         |     :---:      | ---: |
