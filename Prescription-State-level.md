@@ -5,7 +5,7 @@
 |Number of Instances:|613| 
 |Area:|Social|
 |Attribute Characteristics:| Categorical, Float| 
-|Number of Attributes:|14|
+|Number of Attributes:|4|
 |Missing Values?:|Yes| 
 |Year range:|2006-2017|
 # Source:
