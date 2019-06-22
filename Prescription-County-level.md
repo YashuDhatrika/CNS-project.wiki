@@ -4,7 +4,7 @@
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
 |Number of Instances|34,573| 
-|Area|USAl|
+|Area|USA|
 |Attribute Characteristics| Categorical, Float,Integer| 
 |Number of Attributes|5|
 |Missing Values?|Yes| 
