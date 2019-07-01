@@ -64,3 +64,4 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 
 
 # Relevant Papers:
+1.[Is Specialization Good for Regional Economic Development? Thomas Kemeny & Michael Storper](https://www.tandfonline.com/doi/full/10.1080/00343404.2014.899691)
