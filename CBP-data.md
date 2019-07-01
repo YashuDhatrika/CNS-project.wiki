@@ -25,7 +25,7 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 # Attribute Information:
 |Variable|	Type|
 |----------|----------------|
-|Year      | Interger|
+|Year      | INT|
 |State     | Object|
 |countyfips     | Object|
 |NAICS      | Object|
