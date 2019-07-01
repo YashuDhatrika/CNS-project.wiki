@@ -53,7 +53,6 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 ## Dataset preview
 
 |year|countyfips|State|est|naics|
-
 | :---         |     :---:      | :---:  | :---:      | ---: |
 |2009|1003 |AL|3|623220|
 |2010|1003|AL|3|623220|
