@@ -1,12 +1,6 @@
 
 # Summary
-
-
-
-
-
-
-Dataset: County Business Patterns, NAICS –623220,622210,621420
+# Dataset: County Business Patterns, NAICS –623220,622210,621420
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
