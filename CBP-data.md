@@ -12,6 +12,8 @@
 |Year range|2009-2016|
 # Source:
 Downloaded from: https://www.census.gov/en.html
+# Overview of data:
+County Business Patterns (CBP) is an annual series that provides subnational economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas; analyzing economic changes over time; and as a benchmark for other statistical series, surveys, and databases between economic censuses
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
