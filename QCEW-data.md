@@ -1,19 +1,19 @@
 
 # Summary
-# Dataset: County Business Patterns, NAICS –623220,622210,621420
+# Dataset: Quarterly Census of Employment and Wages, NAICS –623220,622210,621420
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|27,963| 
+|Number of Instances|~1.3 M| 
 |Area|USA|
-|Attribute Characteristics| Categorical,Integer| 
-|Number of Attributes|5|
+|Attribute Characteristics| Categorical,Integer,Float| 
+|Number of Attributes|47|
 |Missing Values?|Yes| 
-|Year range|2009-2016|
+|Year range|2010-2018|
 # Source:
-Downloaded from: https://www.census.gov/en.html
+Downloaded from: https://data.bls.gov/cew/doc/titles/industry/industry_titles.htm
 # Overview of data:
-County Business Patterns (CBP) is an annual series that provides subnational economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas; analyzing economic changes over time; and as a benchmark for other statistical series, surveys, and databases between economic censuses
+The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterly count of employment and wages reported by employers covering more than 95 percent of U.S. jobs, available at the county, MSA, state and national levels by industry.
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
