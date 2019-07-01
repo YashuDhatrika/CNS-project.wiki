@@ -53,7 +53,7 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 | :---         |     :---:      | ---: | :---:      | :---: |
 |Anchorage, AK|	AK|	2020|	71.5|2006|
 |Fairbanks North Star, AK |AK|	2090|	54.7|	2006|
-|Juneau, AK|AK|	2110}95.3|2006|
+|Juneau, AK|AK|	2110|95.3|2006|
 |Ketchikan Gateway,AK|AK|	2122|	89.1|2006|
 |Ketchikan Gateway, AK|	AK|	2130|	144.4|	2006|
 
