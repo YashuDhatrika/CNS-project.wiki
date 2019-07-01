@@ -16,47 +16,52 @@ Downloaded from: https://www.census.gov/en.html
 County Business Patterns (CBP) is an annual series that provides subnational economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas; analyzing economic changes over time; and as a benchmark for other statistical series, surveys, and databases between economic censuses
 # Data Set Information:
 |Columns|	Description|
+year	countyfips	State	est	naics
+
 |----------|----------------|
 |Year      | Year data information|
 |State     | State Name|
-|FIPS County Code      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
-|County      |County Name|
-|Prescribing.Rate  |Prescribing rate
+|Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
+|est      | number of establishments, employment during the week of March 12|
+|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.
 # Attribute Information:
 |Variable|	Type|
 |----------|----------------|
 |Year      | Interger|
 |State     | Object|
-|FIPS County Code       | Object|
-|County       | Object|
-|Prescribing.Rate  | Float
+|countyfips     | Object|
+|NAICS      | Object|
+|est | INT
 
 ## Distribution of Variables
- |     |Prescribing.Rate|
+ |     |est|
 |----------|----------------|
-|count|        30868|
-|mean |        87.06|
-|std |          47.61|
-|min |          0|
-|25% |       56.4 |
-|50% |        81.4 |
-|75% |        111.1 |
-|max |         583.8 |
-
-|  |  County| 
-| :---         |     :---:     
-|count  |  34573 |   
-|unique |   3143  |      
-|top   |  Ware, GA|  
-|freq  |    11     |  
+|count|        27962|
+|mean |        5.07|
+|std |          11.70|
+|min |          1.00|
+|25% |       1.00|
+|50% |        2.00 |
+|75% |        4.00 |
+|max |         313 |
+| | State| Countyfips|
+| :---         |     :---:     | :---: |
+|count  |  27773 |   27962|
+|unique |   51  |      2375|
+|top   |  TX|  01055|
+|freq  |    1257     |  24|
 
 ## Dataset preview
-|County|State|FIPS County Code|	Prescribing.Rate| Year|
+|year|countyfips|State|est|naics|
+
 | :---         |     :---:      | ---: | :---:      | :---: |
-|Anchorage, AK|	AK|	2020|	71.5|2006|
-|Fairbanks North Star, AK |AK|	2090|	54.7|	2006|
-|Juneau, AK|AK|	2110|95.3|2006|
-|Ketchikan Gateway,AK|AK|	2122|	89.1|2006|
-|Ketchikan Gateway, AK|	AK|	2130|	144.4|	2006|
+|2009|1003|AL|3|623220|
+|2010|1003|AL|3|623220|
+|2012|1003|AL|1|623220|
+|2013|1003|AL|1|623220|
+|2014|1003|AL|1|623220|
+|2015|1003|AL|5|623220|
+|2016|1003|AL|5|623220|
+
 
 # Relevant Papers:
