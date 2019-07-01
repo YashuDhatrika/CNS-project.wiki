@@ -10,7 +10,6 @@
 |Missing Values?|Yes| 
 |Year range|2006-2016|
 # Source:
-Author: Samuel Kuster
 Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 # Data Set Information:
 |Columns|	Description|
