@@ -16,7 +16,6 @@ Downloaded from: https://www.census.gov/en.html
 County Business Patterns (CBP) is an annual series that provides subnational economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas; analyzing economic changes over time; and as a benchmark for other statistical series, surveys, and databases between economic censuses
 # Data Set Information:
 |Columns|	Description|
-year	countyfips	State	est	naics
 
 |----------|----------------|
 |Year      | Year data information|
@@ -55,7 +54,7 @@ year	countyfips	State	est	naics
 ## Dataset preview
 |year|countyfips|State|est|naics|
 
-| :---         |     :---:      | ---: | :---:      | :---: |
+| :---         |     :---:      | :---:  | :---:      | ---: |
 |2009|1003|AL|3|623220|
 |2010|1003|AL|3|623220|
 |2012|1003|AL|1|623220|
