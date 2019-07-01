@@ -23,7 +23,7 @@ year	countyfips	State	est	naics
 |State     | State Name|
 |Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
 |est      | number of establishments, employment during the week of March 12|
-|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.
+|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.|
 # Attribute Information:
 |Variable|	Type|
 |----------|----------------|
@@ -31,7 +31,7 @@ year	countyfips	State	est	naics
 |State     | Object|
 |countyfips     | Object|
 |NAICS      | Object|
-|est | INT
+|est | INT|
 
 ## Distribution of Variables
  |     |est|
@@ -44,6 +44,7 @@ year	countyfips	State	est	naics
 |50% |        2.00 |
 |75% |        4.00 |
 |max |         313 |
+
 | | State| Countyfips|
 | :---         |     :---:     | :---: |
 |count  |  27773 |   27962|
