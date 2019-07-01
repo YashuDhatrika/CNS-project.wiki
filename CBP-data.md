@@ -1,14 +1,14 @@
 
 # Summary
-|Variable| Value	|
-|----------|----------------|
+
 
 
 
 
 
 Dataset: County Business Patterns, NAICS –623220,622210,621420
-|||
+|Variable| Value	|
+|----------|----------------|
 |Data Set Characteristics | Multivariate| 
 |Number of Instances|27,963| 
 |Area|USA|
