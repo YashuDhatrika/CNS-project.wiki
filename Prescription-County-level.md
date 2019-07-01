@@ -17,48 +17,44 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |----------|----------------|
 |Year      | Year data information|
 |State     | State Name|
-|State.ABBR      | Abbrev. of State|
+|FIPS County Code      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
+|County      |County Name|
 |Prescribing.Rate  |Prescribing rate
 # Attribute Information:
 |Variable|	Type|
 |----------|----------------|
 |Year      | Interger|
 |State     | Object|
-|State.ABBR      | Object|
+|FIPS County Code       | Object|
+|County       | Object|
 |Prescribing.Rate  | Float
 
 ## Distribution of Variables
  |     |Prescribing.Rate|
 |----------|----------------|
-|count|        612.000000|
-|mean |        79.405392|
-|std |          23.163919|
-|min |          28.500000|
-|25% |        62.300000 |
-|50% |        77.200000 |
-|75% |        91.600000 |
-|max |         146.900000 |
+|count|        30868|
+|mean |        87.06|
+|std |          47.61|
+|min |          0|
+|25% |       56.4 |
+|50% |        81.4 |
+|75% |        111.1 |
+|max |         583.8 |
 
-|  |  State| State.ABBR|
-| :---         |     :---:      | ---: |
-|count  |  612  |      612|
-|unique |   51  |       51|
-|top   |  Utah         MN|
-|freq  |    12     |    12|
-
-
+|  |  County| 
+| :---         |     :---:     
+|count  |  34573 |   
+|unique |   3143  |      
+|top   |  Ware, GA|  
+|freq  |    11     |  
 
 ## Dataset preview
-|State|	Year|	State.ABBR|	Prescribing.Rate|
-| :---         |     :---:      | ---: | :---:      | 
-|Alabama|	2006|	AL|	115.6|
-|Alabama |	2007|	AL|	120.3|
-|Alabama|	2008|	AL|	126.1|
-|Alabama|	2009|	AL|	131.6|
-
-
-
-
-
+|County|State|FIPS County Code|	Prescribing.Rate| Year|
+| :---         |     :---:      | ---: | :---:      | :---: |
+|Anchorage, AK|	AK|	2020|	71.5|2006|
+|Fairbanks North Star, AK |AK|	2090|	54.7|	2006|
+|Juneau, AK|AK|	2110}95.3|2006|
+|Ketchikan Gateway,AK|AK|	2122|	89.1|2006|
+|Ketchikan Gateway, AK|	AK|	2130|	144.4|	2006|
 
 # Relevant Papers:
