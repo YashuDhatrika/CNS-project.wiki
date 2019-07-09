@@ -130,6 +130,22 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 |min|0|-5829|-100|-102291000|
 |max|244976|11688|954.5|244829900|
 
+||oty_total_qtrly_wages_pct|oty_taxable_qtrly_wages_chg|oty_taxable_qtrly_wages_chg.1|oty_qtrly_contributions_chg|
+|----------|--------|-----|----|-----|
+|count|134912|134912|134912|134912|
+|mean|1.282465|30274.17|2.251442|476.2977|
+|std|12.348581|747309|38.614263|30741.13|
+|min|-100|-36180790|-100|-1541473|
+|max|1511.6|85603100|5131.6|3825162|
+
+||oty_avg_wkly_wage_chg|oty_avg_wkly_wage_pct|oty_qtrly_contributions_pct|
+|----------|--------|-----|----|
+|count|134912|134912|134912|
+|mean|2.643523|0.496079|4.131311|
+|std|49.283226|5.665173|158.514274|
+|min|-7401|-100|-100|
+|max|7575|732.6|34300|
+
 
 
 
