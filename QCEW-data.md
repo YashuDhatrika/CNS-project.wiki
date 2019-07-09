@@ -20,8 +20,50 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 |Year      | Year data information|
 |State     | State Name|
 |Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
-|est      | number of establishments, employment during the week of March 12|
 |naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.|
+|area_fips|5-characterÊFIPS code|
+|own_code|1-characterÊownership code|
+|industry_code|6-characterÊindustry code (NAICS, SuperSector)|
+|agglvl_code|2-characterÊaggregation level code|
+|size_code|1-characterÊsize code|
+|year|4-character year|
+|qtr|1-character quarter (always A for annual)|
+|disclosure_code|1-character disclosure code (either ' '(blank) or 'N' not disclosed)|
+|qtrly_estabs|Count of establishments for a given quarter|
+|month1_emplvl|Employment level for the first month of a given quarter|
+|month2_emplvl|Employment level for the second month of a given quarter|
+|month3_emplvl|Employment level for the third month of a given quarter|
+|total_qtrly_wages|Total wages for a given quarter|
+|taxable_qtrly_wages|Taxable wages for a given quarter|
+|qtrly_contributions|Quarterly contributions for a given quarter|
+|avg_wkly_wage|Average weekly wage for a given quarter|
+|lq_disclosure_code|1-character location-quotient disclosure code (either ' '(blank) or 'N' not disclosed|
+|lq_qtrly_estabs|Location quotientÊof the quarterly establishment count relative to the U.S. (Rounded to the hundredths place)|
+|lq_month1_emplvl|Location quotientÊof the emloyment level for the first month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_month2_emplvl|Location quotientÊof the emloyment level for the second month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_month3_emplvl|Location quotientÊof the emloyment level for the third month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_total_qtrly_wages|Location quotientÊof the total wages for a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_taxable_qtrly_wages|Location quotientÊof the total taxable wages for a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_qtrly_contributions|Location quotientÊof the total contributions for a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_avg_wkly_wage|Location quotientÊof the average weekly wage for a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|oty_disclosure_code|1-character over-the-year disclosure code (either ' '(blank) or 'N' not disclosed)|
+|oty_qtrly_estabs_chg|Over-the-year changeÊin the count of establishments for a given quarter|
+|oty_qtrly_estabs_pct_chg|Over-the-year percent changeÊin the count of establishments for a given quarter (Rounded to the tenths place)|
+|oty_month1_emplvl_chg|Over-the-year changeÊin the first month's employment level of a given quarter|
+|oty_month1_emplvl_pct_chg|Over-the-year percent changeÊin the first month's employment level of a given quarter (Rounded to the tenths place)|
+|oty_month2_emplvl_chg|Over-the-year changeÊin the second month's employment level of a given quarter|
+|oty_month2_emplvl_pct_chg|Over-the-year percent changeÊin the second month's employment level of a given quarter (Rounded to the tenths place)|
+|oty_month3_emplvl_chg|Over-the-year changeÊin the third month's employment level of a given quarter|
+|oty_month3_emplvl_pct_chg|Over-the-year percent changeÊin the third month's employment level of a given quarter (Rounded to the tenths place)|
+|oty_total_qtrly_wages_chg|Over-the-year changeÊin total quarterly wages for a given quarter|
+|oty_total_qtrly_wages_pct_chg|Over-the-year percent changeÊin total quarterly wages for a given quarter (Rounded to the tenths place)|
+|oty_taxable_qtrly_wages_chg|Over-the-year changeÊin taxable quarterly wages for a given quarter|
+|oty_taxable_qtrly_wages_pct_chg|Over-the-year percent changeÊin taxable quarterly wages for a given quarter (Rounded to the tenths place)|
+|oty_qtrly_contributions_chg|Over-the-year changeÊin quarterly contributions for a given quarter|
+|oty_qtrly_contributions_pct_chg|Over-the-year percent changeÊin quarterly contributions for a given quarter (Rounded to the tenths place)|
+|oty_avg_wkly_wage_chg|Over-the-year changeÊin average weekly wage for a given quarter|
+|oty_avg_wkly_wage_pct_chg|Over-the-year percent changeÊin average weekly wage for a given quarter (Rounded to the tenths place)|
+
 # Attribute Information:
 |Variable|	Type|
 |----------|----------------|
