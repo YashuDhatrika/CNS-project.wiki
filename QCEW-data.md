@@ -122,13 +122,16 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 |min|1|0|0|0|
 |max|4|10793|243842|244869|
 
+||month3_emplvl|oty_month3_emplvl_chg|oty_month3_emplvl_pct|oty_total_qtrly_wages_chg|
+|----------|--------|-----|----|-----|
+|count|134912|134912|134912|134912|
+|mean|334.300537|8.059468|0.795551|153300.1|
+|std|4721.605766|167.775338|10.608329|3009135|
+|min|0|-5829|-100|-102291000|
+|max|244976|11688|954.5|244829900|
 
-| | State| Countyfips|
-| :---         |     :---:     | :---: |
-|count  |  27773 |   27962|
-|unique |   51  |      2375|
-|top   |  TX|  01055|
-|freq  |    1257     |  24|
+
+
 
 ## Dataset preview
 
