@@ -64,11 +64,54 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 # Attribute Information:
 |Variable|	Type|
 |----------|----------------|
-|Year      | INT|
-|State     | Object|
-|countyfips     | Object|
-|NAICS      | Object|
-|est | INT|
+|area_fips|object|
+|own_code|int64|
+|industry_code|int64|
+|agglvl_code|int64|
+|size_code|int64|
+|year|int64|
+|qtr|int64|
+|disclosure_code|object|
+|area_title|object|
+|own_title|object|
+|industry_title|object|
+|agglvl_title|object|
+|size_title|object|
+|qtrly_estabs_count|int64|
+|month1_emplvl|int64|
+|month2_emplvl|int64|
+|month3_emplvl|int64|
+|total_qtrly_wages|int64|
+|taxable_qtrly_wages|int64|
+|qtrly_contributions|int64|
+|avg_wkly_wage|int64|
+|lq_disclosure_code|object|
+|lq_qtrly_estabs_count|float64|
+|lq_month1_emplvl|float64|
+|lq_month2_emplvl|float64|
+|lq_month3_emplvl|float64|
+|lq_total_qtrly_wages|float64|
+|lq_taxable_qtrly_wages|float64|
+|lq_qtrly_contributions|float64|
+|lq_avg_wkly_wage|float64|
+|oty_disclosure_code|object|
+|oty_qtrly_estabs_count_chg|int64|
+|oty_qtrly_estabs_count_pct_chg|float64|
+|oty_month1_emplvl_chg|int64|
+|oty_month1_emplvl_pct|float64|
+|oty_month2_emplvl_chg|int64|
+|oty_month2_emplvl_pct|float64|
+|oty_month3_emplvl_chg|int64|
+|oty_month3_emplvl_pct|float64|
+|oty_total_qtrly_wages_chg|int64|
+|oty_total_qtrly_wages_pct|float64|
+|oty_taxable_qtrly_wages_chg|int64|
+|oty_taxable_qtrly_wages_chg.1|float64|
+|oty_qtrly_contributions_chg|int64|
+|oty_qtrly_contributions_pct|float64|
+|oty_avg_wkly_wage_chg|int64|
+|oty_avg_wkly_wage_pct|float64|
+
 
 ## Distribution of Variables
  |     |est|
