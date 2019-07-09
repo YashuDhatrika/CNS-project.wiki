@@ -116,7 +116,6 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 ## Distribution of Variables
 ||qtr|qtrly_estabs_count|month1_emplvl|month2_emplvl|
 |----------|--------|-----|----|-----|
-
 |count|134912|134912|134912|134912|
 |mean|2.5|12.975658|332.919325|333.626957|
 |std|1.118038|162.494492|4702.456743|4712.149692|
