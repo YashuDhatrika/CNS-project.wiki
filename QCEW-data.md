@@ -114,16 +114,18 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 
 
 ## Distribution of Variables
- |     |est|
-|----------|----------------|
-|count|        27962|
-|mean |        5.07|
-|std |          11.70|
-|min |          1.00|
-|25% |       1.00|
-|50% |        2.00 |
-|75% |        4.00 |
-|max |         313 |
+||qtr|qtrly_estabs_count|month1_emplvl|month2_emplvl|
+|----------|--------|-----|----|-----|
+
+|count|134912|134912|134912|134912|
+|mean|2.5|12.975658|332.919325|333.626957|
+|std|1.118038|162.494492|4702.456743|4712.149692|
+|min|1|0|0|0|
+|0.25|1.75|1|0|0|
+|0.5|2.5|2|0|0|
+|0.75|3.25|5|0|0|
+|max|4|10793|243842|244869|
+
 
 | | State| Countyfips|
 | :---         |     :---:     | :---: |
