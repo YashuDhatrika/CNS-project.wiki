@@ -65,10 +65,10 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 |Variable|	Type|
 |----------|----------------|
 |area_fips|object|
-|own_code|int64|
-|industry_code|int64|
-|agglvl_code|int64|
-|size_code|int64|
+|own_code|object|
+|industry_code|object|
+|agglvl_code|object|
+|size_code|object|
 |year|int64|
 |qtr|int64|
 |disclosure_code|object|
