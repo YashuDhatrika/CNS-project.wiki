@@ -17,12 +17,9 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
-|Year      | Year data information|
-|State     | State Name|
-|Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
 |naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.|
-|area_fips|5-characterÊFIPS code|
-|own_code|1-characterÊownership code|
+|area_fips|5-character FIPS code|
+|own_code|1-character ownership code|
 |industry_code|6-characterÊindustry code (NAICS, SuperSector)|
 |agglvl_code|2-characterÊaggregation level code|
 |size_code|1-characterÊsize code|
