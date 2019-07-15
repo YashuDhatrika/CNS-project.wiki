@@ -23,9 +23,7 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 |State     | State Name|
 |Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
 |est      | number of establishments, employment during the week of March 12|
-|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.census.gov/econ/isp/index.php) But we are considering only 3 code which is related to Health domain.
-622110 - General medical and surgical hospitals
-621420 - Outpatient mental health and substance abuse centers
+|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.census.gov/econ/isp/index.php) But we are considering only 3 code which is related to Health domain.622110 - General medical and surgical hospitals,621420 - Outpatient mental health and substance abuse centers
 623220 - Residential mental health and substance abuse facilities|
 
 
