@@ -30,9 +30,7 @@ The data in the maps show the geographic distribution in the United States, at c
 |mean |        87.06|
 |std |          47.61|
 |min |          0|
-|25% |       56.4 |
 |50% |        81.4 |
-|75% |        111.1 |
 |max |         583.8 |
 
 ## Data Dictionary
