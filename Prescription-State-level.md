@@ -2,7 +2,7 @@
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|613| 
+|Number of Instances|612| 
 |Area|USAl|
 |Attribute Characteristics| Categorical, Float| 
 |Number of Attributes|4|
