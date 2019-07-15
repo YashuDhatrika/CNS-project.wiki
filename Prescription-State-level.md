@@ -25,14 +25,12 @@ The data shows the geographic distribution in the United States, at the state le
 ## Distribution of Variables
  |     |Prescribing.Rate|
 |----------|----------------|
-|count|        612.000000|
-|mean |        79.405392|
-|std |          23.163919|
-|min |          28.500000|
-|25% |        62.300000 |
-|50% |        77.200000 |
-|75% |        91.600000 |
-|max |         146.900000 |
+|count|        612.00|
+|mean |        79.40|
+|std |          23.16|
+|min |          28.50|
+|50% |        77.20 |
+|max |         146.90 |
 
 ## Data Dictionary
 | Variables |  Values|
