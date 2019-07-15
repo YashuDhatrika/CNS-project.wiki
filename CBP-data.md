@@ -4,7 +4,7 @@
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|27,963| 
+|Number of Instances|27,962| 
 |Area|USA|
 |Attribute Characteristics| Categorical,Integer| 
 |Number of Attributes|5|
