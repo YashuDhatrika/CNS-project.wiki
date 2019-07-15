@@ -26,7 +26,7 @@ The data in the maps show the geographic distribution in the United States, at c
 ## Distribution of Variables
  |     |Prescribing.Rate|
 |----------|----------------|
-|count|        30868|
+|count|        34,573|
 |mean |        87.06|
 |std |          47.61|
 |min |          0|
