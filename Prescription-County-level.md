@@ -8,9 +8,11 @@
 |Attribute Characteristics| Categorical, Float,Integer| 
 |Number of Attributes|5|
 |Missing Values?|Yes| 
-|Year range|2006-2016|
+|Year range|2006-2017|
 # Source:
-Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
+Downloaded from:  https://www.cdc.gov/drugoverdose/maps/rxrate-maps.html
+# Overview of Data
+The data in the maps show the geographic distribution in the United States, at county levels, of retail opioid prescriptions dispensed per 100 persons per year from 2006–2017. The county maps portray these rates for 87.6% to 94.0% of U.S. counties for a given year from 2006-2017.
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
@@ -18,15 +20,8 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |State     | State Name|
 |FIPS County Code      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
 |County      |County Name|
-|Prescribing.Rate  |Prescribing rate
-# Attribute Information:
-|Variable|	Type|
-|----------|----------------|
-|Year      | Interger|
-|State     | Object|
-|FIPS County Code       | Object|
-|County       | Object|
-|Prescribing.Rate  | Float
+|Prescribing.Rate  |Prescribing rate|
+
 
 ## Distribution of Variables
  |     |Prescribing.Rate|
@@ -40,20 +35,13 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |75% |        111.1 |
 |max |         583.8 |
 
-|  |  County| 
-| :---         |     :---:     
-|count  |  34573 |   
-|unique |   3143  |      
-|top   |  Ware, GA|  
-|freq  |    11     |  
+## Data Dictionary
+| Variables |  Values|
+| ---         |     ---     | 
+|Year |2006, 2007, 2008, 2009,2010, 2011, 2012, 2013, 2014, 2015, 2016,2017|
+|FIPS County Code|1001, 1003, 1005, ..., 56041, 56043, 56045 |
+|State|AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI,MN,MS,MO,MT,NE,NV,NH,NJ,NM,NY,NC,ND,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VT,VA,WA,WV,WI |
 
-## Dataset preview
-|County|State|FIPS County Code|	Prescribing.Rate| Year|
-| :---         |     :---:      | ---: | :---:      | :---: |
-|Anchorage, AK|	AK|	2020|	71.5|2006|
-|Fairbanks North Star, AK |AK|	2090|	54.7|	2006|
-|Juneau, AK|AK|	2110|95.3|2006|
-|Ketchikan Gateway,AK|AK|	2122|	89.1|2006|
-|Ketchikan Gateway, AK|	AK|	2130|	144.4|	2006|
 
 # Relevant Papers:
+1.Dionissi Aliprantis, Kyle Fee, and Mark E Schweitzer. Opioids and the labormarket. 2019.
