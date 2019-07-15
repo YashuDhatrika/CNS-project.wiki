@@ -3,7 +3,7 @@
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|34,573| 
+|Number of Instances|37,542| 
 |Area|USA|
 |Attribute Characteristics| Categorical, Float,Integer| 
 |Number of Attributes|5|
@@ -39,6 +39,7 @@ The data in the maps show the geographic distribution in the United States, at c
 |Year |2006, 2007, 2008, 2009,2010, 2011, 2012, 2013, 2014, 2015, 2016,2017|
 |FIPS County Code|1001, 1003, 1005, ..., 56041, 56043, 56045 |
 |State|AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI,MN,MS,MO,MT,NE,NV,NH,NJ,NM,NY,NC,ND,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VT,VA,WA,WV,WI |
+|County Name| 'Autauga County, AL', 'Baldwin County, AL', 'Barbour County, AL',..., 'Uinta County, WY', 'WashakieCounty, WY','Weston County, WY'|
 
 
 # Relevant Papers:
