@@ -1,15 +1,16 @@
 
 # Summary
-# Dataset: Quarterly Census of Employment and Wages, NAICS –623220,622210,621420
+# Dataset: Quarterly Census of Employment and Wages, NAICS 
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|~1.3 M| 
+|Number of Instances|134912| 
 |Area|USA|
 |Attribute Characteristics| Categorical,Integer,Float| 
 |Number of Attributes|47|
 |Missing Values?|Yes| 
 |Year range|2010-2018|
+|NAICS code considered|623220,622210,621420|
 # Source:
 Downloaded from: https://data.bls.gov/cew/doc/titles/industry/industry_titles.htm
 # Overview of data:
@@ -36,9 +37,9 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 |avg_wkly_wage|Average weekly wage for a given quarter|
 |lq_disclosure_code|1-character location-quotient disclosure code (either ' '(blank) or 'N' not disclosed|
 |lq_qtrly_estabs|Location quotientÊof the quarterly establishment count relative to the U.S. (Rounded to the hundredths place)|
-|lq_month1_emplvl|Location quotientÊof the emloyment level for the first month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
-|lq_month2_emplvl|Location quotientÊof the emloyment level for the second month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
-|lq_month3_emplvl|Location quotientÊof the emloyment level for the third month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_month1_emplvl|Location quotientÊof the employment level for the first month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_month2_emplvl|Location quotientÊof the employment level for the second month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
+|lq_month3_emplvl|Location quotientÊof the employment level for the third month of a given quarter relative to the U.S. (Rounded to the hundredths place)|
 |lq_total_qtrly_wages|Location quotientÊof the total wages for a given quarter relative to the U.S. (Rounded to the hundredths place)|
 |lq_taxable_qtrly_wages|Location quotientÊof the total taxable wages for a given quarter relative to the U.S. (Rounded to the hundredths place)|
 |lq_qtrly_contributions|Location quotientÊof the total contributions for a given quarter relative to the U.S. (Rounded to the hundredths place)|
@@ -60,57 +61,6 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 |oty_qtrly_contributions_pct_chg|Over-the-year percent changeÊin quarterly contributions for a given quarter (Rounded to the tenths place)|
 |oty_avg_wkly_wage_chg|Over-the-year changeÊin average weekly wage for a given quarter|
 |oty_avg_wkly_wage_pct_chg|Over-the-year percent changeÊin average weekly wage for a given quarter (Rounded to the tenths place)|
-
-# Attribute Information:
-|Variable|	Type|
-|----------|----------------|
-|area_fips|object|
-|own_code|object|
-|industry_code|object|
-|agglvl_code|object|
-|size_code|object|
-|year|int64|
-|qtr|int64|
-|disclosure_code|object|
-|area_title|object|
-|own_title|object|
-|industry_title|object|
-|agglvl_title|object|
-|size_title|object|
-|qtrly_estabs_count|int64|
-|month1_emplvl|int64|
-|month2_emplvl|int64|
-|month3_emplvl|int64|
-|total_qtrly_wages|int64|
-|taxable_qtrly_wages|int64|
-|qtrly_contributions|int64|
-|avg_wkly_wage|int64|
-|lq_disclosure_code|object|
-|lq_qtrly_estabs_count|float64|
-|lq_month1_emplvl|float64|
-|lq_month2_emplvl|float64|
-|lq_month3_emplvl|float64|
-|lq_total_qtrly_wages|float64|
-|lq_taxable_qtrly_wages|float64|
-|lq_qtrly_contributions|float64|
-|lq_avg_wkly_wage|float64|
-|oty_disclosure_code|object|
-|oty_qtrly_estabs_count_chg|int64|
-|oty_qtrly_estabs_count_pct_chg|float64|
-|oty_month1_emplvl_chg|int64|
-|oty_month1_emplvl_pct|float64|
-|oty_month2_emplvl_chg|int64|
-|oty_month2_emplvl_pct|float64|
-|oty_month3_emplvl_chg|int64|
-|oty_month3_emplvl_pct|float64|
-|oty_total_qtrly_wages_chg|int64|
-|oty_total_qtrly_wages_pct|float64|
-|oty_taxable_qtrly_wages_chg|int64|
-|oty_taxable_qtrly_wages_chg.1|float64|
-|oty_qtrly_contributions_chg|int64|
-|oty_qtrly_contributions_pct|float64|
-|oty_avg_wkly_wage_chg|int64|
-|oty_avg_wkly_wage_pct|float64|
 
 
 ## Distribution of Variables
@@ -151,15 +101,7 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 
 ## Dataset preview
 
-|area_fips|own_code|industry_code|agglvl_code|size_code|year|qtr|disclosure_code|area_title|own_title|industry_title|agglvl_title|size_title|qtrly_estabs_count|month1_emplvl|month2_emplvl|month3_emplvl|total_qtrly_wages|taxable_qtrly_wages|qtrly_contributions|avg_wkly_wage|lq_disclosure_code|lq_qtrly_estabs_count|lq_month1_emplvl|lq_month2_emplvl|lq_month3_emplvl|lq_total_qtrly_wages|lq_taxable_qtrly_wageslq_qtrly_contributions|lq_avg_wkly_wage|oty_disclosure_code|oty_qtrly_estabs_count_chg|oty_qtrly_estabs_count_pct_chg|oty_month1_emplvl_chg|oty_month1_emplvl_pct|oty_month2_emplvl_chg|oty_month2_emplvl_pct|oty_month3_emplvl_chg|oty_month3_emplvl_pct|oty_total_qtrly_wages_chg|oty_total_qtrly_wages_pct|oty_taxable_qtrly_wages_chg|oty_taxable_qtrly_wages_chg|oty_qtrly_contributions_chg|oty_qtrly_contributions_pct|oty_avg_wkly_wage_chg|oty_avg_wkly_wage_pct|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|1000|5|621420|58|0|2010|1||Alabama -- Statewide|Private|Outpatient mental health centers|State, NAICS 6-digit -- by ownership sector|All establishment sizes|73|1443|1428|1453|11489012|7954663|212555|613||0.77|0.58|0.58|0.59|0.67|1.070.94|1.14||9|14.1|154|11.9|142|11|161|12.5|863387|8.1|840668|11.8|119892|129.4|-21|-3.3|
-|1000|5|621420|58|0|2010|2||Alabama -- Statewide|Private|Outpatient mental health centers|State, NAICS 6-digit -- by ownership sector|All establishment sizes|74|1472|1487|1504|11915761|2449752|66877|616||0.78|0.59|0.6|0.61|0.62|0.990.89|1.04||11|17.5|178|13.8|198|15.4|205|15.8|1052683|9.7|348437|16.6|40880|157.2|-30|-4.6|
-|1015|5|621420|78|0|2010|1||Calhoun County, Alabama|Private|Outpatient mental health centers|County, NAICS 6-digit -- by ownership sector|All establishment sizes|3|27|27|27|220572|96410|2775|628||1.47|0.42|0.42|0.42|0.54|0.590.55|1.27|N|1|50|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
-|1047|3|621420|78|0|2010|1||Dallas County, Alabama|Local Government|Outpatient mental health centers|County, NAICS 6-digit -- by ownership sector|All establishment sizes|5|129|127|131|790395|0|0|471||218.75|98.28|97.1|99.9|94.14|00|0.96||0|0|1|0.8|1|0.8|0|0|-31128|-3.8|0|0|0|0|-21|-4.3|
-|1047|3|621420|78|0|2010|2||Dallas County, Alabama|Local Government|Outpatient mental health centers|County, NAICS 6-digit -- by ownership sector|All establishment sizes|5|129|135|131|797636|0|0|466||216.58|98.22|101.93|100.19|90.15|00|0.9||0|0|-6|-4.4|2|1.5|0|0|7183|0.9|0|0|0|0|9|2|
-|1047|3|621420|78|0|2010|3||Dallas County, Alabama|Local Government|Outpatient mental health centers|County, NAICS 6-digit -- by ownership sector|All establishment sizes|5|128|131|127|782426|0|0|468||220.35|99.27|101.45|98.26|82.48|00|0.83||0|0|-4|-3|-3|-2.2|-9|-6.6|-6917|-0.9|0|0|0|0|15|3.3|
-|1047|3|621420|78|0|2010|4||Dallas County, Alabama|Local Government|Outpatient mental health centers|County, NAICS 6-digit -- by ownership sector|All establishment sizes|5|132|132|135|813732|0|0|471||221.95|103.35|103.52|105.62|88.1|00|0.85||0|0|-2|-1.5|2|1.5|7|5.5|16307|2|0|0|0|0|2|0.4|
+
 
 
 
