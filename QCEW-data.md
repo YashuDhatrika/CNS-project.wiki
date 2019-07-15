@@ -8,7 +8,7 @@
 |Area|USA|
 |Attribute Characteristics| Categorical,Integer,Float| 
 |Number of Attributes|47|
-|Missing Values?|Yes| 
+|Missing Values?|No| 
 |Year range|2010-2018|
 |NAICS code considered|623220,622210,621420|
 # Source:
