@@ -13,9 +13,19 @@
 |NAICS values considered|623220,622210,621420|
 
 # Source:
-Downloaded from: https://www.census.gov/en.html
+Downloaded from: https://download.bls.gov/pub/time.series/la/
 # Overview of data:
-County Business Patterns (CBP) is an annual series that provides subnational economic data by industry. This series includes the number of establishments, employment during the week of March 12, first quarter payroll, and annual payroll. This data is useful for studying the economic activity of small areas; analyzing economic changes over time; and as a benchmark for other statistical series, surveys, and databases between economic censuses
+The Local Area Unemployment Statistics (LAUS) program is a federal-state cooperative effort in which monthly estimates of total employment and unemployment are prepared for approximately 7,000 areas:
+
+Census regions and divisions
+States
+Metropolitan Statistical Areas and Metropolitan NECTAS (New England City and Town Areas)
+Metropolitan Divisions and NECTA Divisions
+Micropolitan Statistical Areas and Micropolitan NECTAs
+Combined Metropolitan Statistical Areas and Combined NECTAs
+Small Labor Market Areas
+Counties and county equivalents
+Cities of 25,000 population or more
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
