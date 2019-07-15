@@ -7,7 +7,7 @@
 |Area|USA|
 |Attribute Characteristics| Categorical, Float,Integer| 
 |Number of Attributes|5|
-|Missing Values?|Yes| 
+|Missing Values?|Yes(~10%)| 
 |Year range|2006-2017|
 # Source:
 Downloaded from:  https://www.cdc.gov/drugoverdose/maps/rxrate-maps.html
@@ -26,12 +26,12 @@ The data in the maps show the geographic distribution in the United States, at c
 ## Distribution of Variables
  |     |Prescribing.Rate|
 |----------|----------------|
-|count|        34,573|
-|mean |        87.06|
-|std |          47.61|
-|min |          0|
-|50% |        81.4 |
-|max |         583.8 |
+|count	|33,823|
+|mean|	85.39|
+|std	|47.10|
+|min|	0.00|
+|50%|	79.80|
+|max|	583.80|
 
 ## Data Dictionary
 | Variables |  Values|
