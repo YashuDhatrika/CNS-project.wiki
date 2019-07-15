@@ -106,4 +106,6 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 
 
 # Relevant Papers:
-1.[Is Specialization Good for Regional Economic Development? Thomas Kemeny & Michael Storper](https://www.tandfonline.com/doi/full/10.1080/00343404.2014.899691)
+1.Currie, J., Jin, J. and Schnell, M., 2019. US Employment and Opioids: Is There a Connection?☆. In Health and Labor Markets (pp. 253-280). Emerald Publishing Limited.                
+2. Betz, M.R. and Jones, L.E., 2018. Wage and employment growth in America’s drug epidemic: Is all growth created equal?. American journal of agricultural economics, 100(5), pp.1357-1374.
+3.Gutierrez, I.A. and Michaud, P.C., 2019. Job Insecurity and Older Workers’ Mental Health in the United States☆', Health and Labor Markets (Research in Labor Economics, Volume 47).
