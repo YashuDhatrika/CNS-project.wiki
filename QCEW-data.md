@@ -1,6 +1,6 @@
 
 # Summary
-# Dataset: Quarterly Census of Employment and Wages, NAICS 
+# Dataset: Quarterly Census of Employment and Wages
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
