@@ -36,18 +36,12 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 |max |         313 |
 
 
-## Dataset preview
-
-|year|countyfips|State|est|naics|
-| :---         |     :---:      | ---: | :---:      | :---: |
-|2009|1003 |AL|3|623220|
-|2010|1003|AL|3|623220|
-|2012|1003|AL|1|623220|
-|2013|1003|AL|1|623220|
-|2014|1003|AL|1|623220|
-|2015|1003|AL|5|623220|
-|2016|1003|AL|5|623220|
-
+|Variable|Values|
+| :---         |     :---:      |
+|Year|2009,2010,20112012,2013,2014,2015,2016 |
+|countyfips|1001, 1003, 1005, ..., 56041, 56043, 56045|
+|State|,AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI,MN,MS,MO,MT,NE,NV,NH,NJ,NM,NY,NC,ND,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VT,VA,WA,WV,WI|
+|naics|623220,622210,621420|
 
 # Relevant Papers:
 1.[Is Specialization Good for Regional Economic Development? Thomas Kemeny & Michael Storper](https://www.tandfonline.com/doi/full/10.1080/00343404.2014.899691)                                                                                  
