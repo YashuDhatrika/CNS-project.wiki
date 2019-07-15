@@ -6,7 +6,7 @@
 |Area|USAl|
 |Attribute Characteristics| Categorical, Float| 
 |Number of Attributes|4|
-|Missing Values?|Yes| 
+|Missing Values?|No| 
 |Year range|2006-2017|
 # Source:
 Author: Samuel Kuster
@@ -32,24 +32,13 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |75% |        91.600000 |
 |max |         146.900000 |
 
-|  |  State| State.ABBR|
-| :---         |     :---:      | ---: |
-|count  |  612  |      612|
-|unique |   51  |       51|
-|top   |  Utah         MN|
-|freq  |    12     |    12|
+## Data Dictionary
+| Variables |  Values|
+| ---         |     ---     | 
+|Year |2006, 2007, 2008, 2009,2010, 2011, 2012, 2013, 2014, 2015, 2016,2017|
+|State| 'Alabama', 'Alaska', 'Iowa', 'Arizona', 'Arkansas', 'California','Colorado', 'Connecticut', 'Delaware', 'District of Columbia','Florida', 'Georgia', 'Kansas', 'Hawaii', 'Idaho', 'Illinois','Texas', 'Indiana', 'Kentucky', 'Louisiana', 'Maine', 'Maryland','Massachusetts', 'Michigan', 'Minnesota', 'Mississippi','Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire','New Jersey', 'New Mexico', 'New York', 'North Carolina','North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania','Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee','Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia','Wisconsin', 'Wyoming'|
 
-
-
-## Dataset preview
-|State|	Year|	State.ABBR|	Prescribing.Rate|
-| :---         |     :---:      | ---: | :---:      | 
-|Alabama|	2006|	AL|	115.6|
-|Alabama |	2007|	AL|	120.3|
-|Alabama|	2008|	AL|	126.1|
-|Alabama|	2009|	AL|	131.6|
-
-
+|State.ABBR      |AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI,MN,MS,MO,MT,NE,NV,NH,NJ,NM,NY,NC,ND,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VT,VA,WA,WV,WI |
 
 
 
