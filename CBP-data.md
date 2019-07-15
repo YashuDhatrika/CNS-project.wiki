@@ -1,6 +1,6 @@
 
 # Summary
-# Dataset: County Business Patterns, NAICS –623220,622210,621420
+# Dataset: County Business Patterns
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
@@ -10,6 +10,8 @@
 |Number of Attributes|5|
 |Missing Values?|Yes| 
 |Year range|2009-2016|
+|NAICS values considered|623220,622210,621420|
+
 # Source:
 Downloaded from: https://www.census.gov/en.html
 # Overview of data:
@@ -22,14 +24,7 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 |Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
 |est      | number of establishments, employment during the week of March 12|
 |naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.|
-# Attribute Information:
-|Variable|	Type|
-|----------|----------------|
-|Year      | INT|
-|State     | Object|
-|countyfips     | Object|
-|NAICS      | Object|
-|est | INT|
+
 
 ## Distribution of Variables
  |     |est|
@@ -38,17 +33,9 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 |mean |        5.07|
 |std |          11.70|
 |min |          1.00|
-|25% |       1.00|
 |50% |        2.00 |
-|75% |        4.00 |
 |max |         313 |
 
-| | State| Countyfips|
-| :---         |     :---:     | :---: |
-|count  |  27773 |   27962|
-|unique |   51  |      2375|
-|top   |  TX|  01055|
-|freq  |    1257     |  24|
 
 ## Dataset preview
 
