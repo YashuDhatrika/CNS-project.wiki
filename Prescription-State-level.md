@@ -11,7 +11,7 @@
 # Source:
 Author: Samuel Kuster
 Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxrate-maps.html
-#Overview of data:
+# Overview of data:
 The data shows the geographic distribution in the United States, at the state level, of retail opioid prescriptions dispensed per 100 persons per year from 2006–2017.
 
 # Data Set Information:
