@@ -18,7 +18,6 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
-|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.naics.com/business-lists/counts-by-naics-code/?) But we are considering only 3 code which is related to Health domain.|
 |area_fips|5-character FIPS code|
 |own_code|1-character ownership code|
 |industry_code|6-characterÊindustry code (NAICS, SuperSector)|
@@ -99,10 +98,17 @@ The Quarterly Census of Employment and Wages (QCEW) program publishes a quarterl
 
 
 
-## Dataset preview
-
-
-
+## Data Dictionary
+|Variable|	Values|
+|----------|----------------|
+|area_fips|1000,1001,1003,1005,1015,1017,1021,1033,1043,1045,1047,1049,1051,1055,1057,1061,1067,1069,1073,1075,1077,1079,1081,1083,1085,1089...........54305|
+|own_code|1,2,3,5|
+|industry_code|621420,622210,623220|
+|agglvl_code|18,48,58,78|
+|size_code|0|
+|year|2011,2012...2018|
+|qtr|1,2,3,4|
+|disclosure_code|1-character disclosure code (either ' '(blank) or 'N' not disclosed)|
 
 
 # Relevant Papers:
