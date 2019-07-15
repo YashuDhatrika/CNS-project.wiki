@@ -17,14 +17,8 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 |Year      | Year data information|
 |State     | State Name|
 |State.ABBR      | Abbrev. of State|
-|Prescribing.Rate  |Prescribing rate
-# Attribute Information:
-|Variable|	Type|
-|----------|----------------|
-|Year      | Interger|
-|State     | Object|
-|State.ABBR      | Object|
-|Prescribing.Rate  | Float
+|Prescribing.Rate  |Prescribing rate|
+
 
 ## Distribution of Variables
  |     |Prescribing.Rate|
@@ -61,3 +55,4 @@ Downloaded from: https://www.cdc.gov/drugoverdose/maps/rxstate2006.html
 
 
 # Relevant Papers:
+1.Dionissi Aliprantis, Kyle Fee, and Mark E Schweitzer. Opioids and the labormarket. 2019.
