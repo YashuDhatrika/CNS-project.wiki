@@ -46,3 +46,4 @@ County Business Patterns (CBP) is an annual series that provides subnational eco
 # Relevant Papers:
 1. Thomas Kemeny and Michael Storper. Is specialization good for regional economic development? Regional Studies, 49(6):1003–1018, 2015.                                                                               
 2. Janet R Cummings, Hefei Wen, Michelle Ko, and Benjamin G Druss.Race/ethnicity and geographic access to medicaid substance use disordertreatment facilities in the united states.JAMA psychiatry, 71(2):190–196,2014.
+3. Oliva, E.M., Trafton, J.A., Harris, A.H. and Gordon, A.J., 2013. Trends in opioid agonist therapy in the Veterans Health Administration: is supply keeping up with demand?. The American journal of drug and alcohol abuse, 39(2), pp.103-107.
