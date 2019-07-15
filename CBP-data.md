@@ -8,7 +8,7 @@
 |Area|USA|
 |Attribute Characteristics| Categorical,Integer| 
 |Number of Attributes|5|
-|Missing Values?|Yes| 
+|Missing Values?|Yes (~1%)| 
 |Year range|2009-2016|
 |NAICS values considered|623220,622210,621420|
 
