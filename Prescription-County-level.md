@@ -43,5 +43,5 @@ The data in the maps show the geographic distribution in the United States, at c
 
 
 # Relevant Papers:
-1.Dionissi Aliprantis, Kyle Fee, and Mark E Schweitzer. Opioids and the labor market. 2019.
+1.Dionissi Aliprantis, Kyle Fee, and Mark E Schweitzer. Opioids and the labor market. 2019.                                                                                                                                               
 2.Gery P Guy Jr, Kun Zhang, Michele K Bohm, Jan Losby, Brian Lewis, Randall Young, Louise B Murphy, and Deborah Dowell. Vital signs: changes in opioid prescribing in the united states, 2006–2015.MMWR. Morbidity and mortality weekly report, 66(26):697, 2017
