@@ -12,18 +12,9 @@
 |Year range|1976-2015|
 
 # Source:
-Downloaded from: https://download.bls.gov/pub/time.series/la/
+Downloaded from: https://seer.cancer.gov/popdata/download.html
 # Overview of data:
-The Local Area Unemployment Statistics (LAUS) program is a federal-state cooperative effort in which monthly estimates of total employment and unemployment are prepared for approximately 7,000 areas:
-
-* Census regions and divisions States
-* Metropolitan Statistical Areas and Metropolitan NECTAS (New England City and Town Areas)
-* Metropolitan Divisions and NECTA Divisions
-* Micropolitan Statistical Areas and Micropolitan NECTAs
-* Combined Metropolitan Statistical Areas and Combined NECTAs
-* Small Labor Market Areas
-* Counties and county-equivalents
-* Cities of 25,000 population or more
+The National Cancer Institute's SEER releases US state-level and county-level population estimates for each year from 1969 to 2016. These data represent a modification of the intercensal and Vintage 2016 annual time series of July 1, county population estimates by age, sex, race, and Hispanic origin produced by the U.S. Census Bureau.
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
