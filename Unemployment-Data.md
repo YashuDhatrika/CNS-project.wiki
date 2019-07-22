@@ -54,12 +54,10 @@ The Local Area Unemployment Statistics (LAUS) program is a federal-state coopera
 |Variable|  Values|
 | ---         |---------|
 |Year|1976,1977,.....2015 |
-|fips|1001, 1003, 1005, ..., 56041, 56043, 56045|
-|State|AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI,MN,MS,MO,MT,NE,NV,NH,NJ,NM,NY,NC,ND,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VT,VA,WA,WV,WI|
-|naics|623220,622210,621420|
+|fips|01,02,03,04.........|
+|State|Alabama,Alaska,Arizona,Arkansas,California,Los Angeles County,Colorado,Connecticut,Delaware,District of Columbia,Florida,Georgia,Hawaii,Idaho,Illinois,Indiana,Iowa,Kansas,Kentucky.....|
+
 
 # Relevant Papers:
-1. Thomas Kemeny and Michael Storper. Is specialization good for regional economic development? Regional Studies, 49(6):1003–1018, 2015.                                                                               
-2. Janet R Cummings, Hefei Wen, Michelle Ko, and Benjamin G Druss.Race/ethnicity and geographic access to Medicaid substance use disorder treatment facilities in the united states.JAMA Psychiatry, 71(2):190–196,2014.
-3. Oliva, E.M., Trafton, J.A., Harris, A.H. and Gordon, A.J., 2013. Trends in opioid agonist therapy in the Veterans Health Administration: is supply keeping up with demand?. The American journal of drug and alcohol abuse, 39(2), pp.103-107.                                                                                                              
-4. McCabe, S.E., Cranford, J.A. and West, B.T., 2008. Trends in prescription drug abuse and dependence, co-occurrence with other substance use disorders, and treatment utilization: results from two national surveys. Addictive Behaviors, 33(10), pp.1297-1305.
+1. Gomes, T., Juurlink, D.N., Dhalla, I.A., Mailis-Gagnon, A., Paterson, J.M. and Mamdani, M.M., 2011. Trends in opioid use and dosing among socio-economically disadvantaged patients. Open Medicine, 5(1), p.e13.                                                                             
+2. Wu, L.T. and Blazer, D.G., 2011. Illicit and nonmedical drug use among older adults: a review. Journal of aging and health, 23(3), pp.481-504.
