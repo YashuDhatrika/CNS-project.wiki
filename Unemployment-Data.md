@@ -4,13 +4,12 @@
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|27,962| 
+|Number of Instances|2,120| 
 |Area|USA|
 |Attribute Characteristics| Categorical,Integer| 
-|Number of Attributes|5|
-|Missing Values?|Yes (~1%)| 
-|Year range|2009-2016|
-|NAICS values considered|623220,622210,621420|
+|Number of Attributes|10|
+|Missing Values?|No| 
+|Year range|1976-2015|
 
 # Source:
 Downloaded from: https://download.bls.gov/pub/time.series/la/
@@ -23,32 +22,39 @@ The Local Area Unemployment Statistics (LAUS) program is a federal-state coopera
 * Micropolitan Statistical Areas and Micropolitan NECTAs
 * Combined Metropolitan Statistical Areas and Combined NECTAs
 * Small Labor Market Areas
-* Counties and county equivalents
+* Counties and county-equivalents
 * Cities of 25,000 population or more
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
 |Year      | Year data information|
-|State     | State Name|
-|Countyfips      | Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States|
-|est      | number of establishments, employment during the week of March 12|
-|naics | North  American Industry  Classification  System  (NAICS)industries. A full list of  NAICS industry code can be found here (https://www.census.gov/econ/isp/index.php) But we are considering only 3 code which is related to Health domain.622110 - General medical and surgical hospitals,621420 - Outpatient mental health and substance abuse centers and 623220 - Residential mental health and substance abuse facilities|
+| State and area | State Name|
+|fips  | Federal Information Processing Standards code which uniquely identified states and state equivalents in the United States|
+|pop|Civilian non-institutional population-the civilian noninstitutional population refers to people 16 years of age and older residing in the 50 States and the District of Columbia who are not inmates of institutions (penal, mental facilities, homes for the aged), and who are not on active duty in the Armed Forces.|
+|tot |Civilian labor force total population. Civilian Labor Force is the sum of civilian employment and civilian unemployment. These individuals are civilians (not members of the Armed Services) who are age 16 years or older, and are not in institutions such as prisons, mental hospitals, or nursing homes.|
+|perc_pop|% of total civilian labor force population|
+|totcivlfempl|total employment civil labor force|
+|perce_pop_employment|% of total employment civil labor force|
+|totue|total unemployment civil labor force|
+|uerate|% of total unemployment civil labor force|
+
 
 ## Distribution of Variables
- |     |est|
-|----------|----------------|
-|count|        27962|
-|mean |        5.07|
-|std |          11.70|
-|min |          1.00|
-|50% |        2.00 |
-|max |         313 |
+| |pop|tot |perc_pop|totcivlfempl|perce_pop_employment|totue|uerate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|count|2120|2120|2120|2120|2120|2120|2120|
+|mean|4072086.98443396|2648741.26650943|65.9303773584905|2477280.44575472|61.9102358490566|171460.820754717|6.16240566037737|
+|std|4380935.05059081|2830002.14877937|4.21530923338635|2633649.57322667|4.74851952509667|212205.595883507|2.08612144981161|
+|min|239917|163570|51|151190|42.8|6091|2.3|
+|50%|2829258.5|1828179|66.3|1708128|62.3|108003.5|5.8|
+|max|30523023|18981770|75.4|17798614|73|2244326|17.8|
+
 
 
 |Variable|  Values|
 | ---         |---------|
-|Year|2009,2010,20112012,2013,2014,2015,2016 |
-|countyfips|1001, 1003, 1005, ..., 56041, 56043, 56045|
+|Year|1976,1977,.....2015 |
+|fips|1001, 1003, 1005, ..., 56041, 56043, 56045|
 |State|AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI,MN,MS,MO,MT,NE,NV,NH,NJ,NM,NY,NC,ND,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VT,VA,WA,WV,WI|
 |naics|623220,622210,621420|
 
