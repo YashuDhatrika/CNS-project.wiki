@@ -69,7 +69,7 @@ The National Cancer Institute's SEER releases US state-level and county-level po
 |state|01,02,.......56,99|
 
 
-
 # Relevant Papers:
-1. Gomes, T., Juurlink, D.N., Dhalla, I.A., Mailis-Gagnon, A., Paterson, J.M. and Mamdani, M.M., 2011. Trends in opioid use and dosing among socio-economically disadvantaged patients. Open Medicine, 5(1), p.e13.                                                                             
-2. Wu, L.T. and Blazer, D.G., 2011. Illicit and nonmedical drug use among older adults: a review. Journal of aging and health, 23(3), pp.481-504.
+1. Sheridan, D.C., Laurie, A., Hendrickson, R.G., Fu, R., Kea, B. and Horowitz, B.Z., 2016. Association of overall opioid prescriptions on adolescent opioid abuse. The Journal of emergency medicine, 51(5), pp.485-490.                                                                           
+2. Hollingsworth, A., Ruhm, C.J. and Simon, K., 2017. Macroeconomic conditions and opioid abuse. Journal of health economics, 56, pp.222-233.
+3. Campbell, C.I., Weisner, C., LeResche, L., Ray, G.T., Saunders, K., Sullivan, M.D., Banta-Green, C.J., Merrill, J.O., Silverberg, M.J., Boudreau, D. and Satre, D.D., 2010. Age and gender trends in long-term opioid analgesic use for noncancer pain. American journal of public health, 100(12), pp.2541-2547.
