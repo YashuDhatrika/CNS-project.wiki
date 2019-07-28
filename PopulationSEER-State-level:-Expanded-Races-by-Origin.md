@@ -4,17 +4,17 @@
 |Variable| Value	|
 |----------|----------------|
 |Data Set Characteristics | Multivariate| 
-|Number of Instances|84,719| 
+|Number of Instances|1378| 
 |Area|USA|
 |Attribute Characteristics| Categorical,Integer| 
-|Number of Attributes|41|
+|Number of Attributes|40|
 |Missing Values?|No| 
-|Year range|1990-2017|
+|Year range|1990-2016|
 
 # Source:
 Downloaded from: https://seer.cancer.gov/popdata/download.html
 # Overview of data:
-The National Cancer Institute's SEER releases US state-level and county-level population estimates for each year from 1990 to 2017. These data represent a modification of the intercensal and Vintage 2016 annual time series of July 1, county population estimates by age, sex, race, and Hispanic origin produced by the U.S. Census Bureau.
+The National Cancer Institute's SEER releases US state-level and county-level population estimates for each year from 1990 to 2016. These data represent a modification of the intercensal and Vintage 2016 annual time series of July 1, county population estimates by age, sex, race, and Hispanic origin produced by the U.S. Census Bureau.
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
@@ -61,21 +61,22 @@ The National Cancer Institute's SEER releases US state-level and county-level po
 
 
 ## Distribution of Variables
-||county|pop_nonhisp|pop_hisp|pop_white|pop_black|pop_native|pop_asian|pop_male|pop_total|perc_white|perc_black|perc_native|perc_asian|perc_nonwhite|perc_above65|perc_female|perc_nonhisp|perc_hisp|
-|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
-|count|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|84719|
-|mean|104.617831|79344.64|12757.98|74483.83|12182.71|1069.285084|4366.798|45192.12|92102.62|87.582306|9.169538|2.108723|1.139386|12.417653|15.542151|50.331036|93.199539|6.800024|
-|std|111.040913|215740.5|102517.8|223805.6|56510.31|4573.373307|36508.12|146662.9|298942.3|16.196501|14.614569|7.862999|3.095628|16.196503|4.414941|2.061791|12.519528|12.519524|
-|min|1|49|0|30|0|0|0|29|55|2.681564|0|0|0|0|1.051673|27.380741|2.216962|0|
-|50%|79|23217|570|21585|755|125|106|12236|24759|94.759705|2.195892|0.414105|0.465277|5.240293|15.16165|50.663074|97.793724|2.206273|
-|max|999|5508975|4918830|7352835|1437609|172974|1635625|4993969|10137920|100|86.89798|97.169456|75.765144|97.318436|56.309879|57.372799|100|97.783035|
+||pop_total|pop_white|pop_black|pop_native|pop_asian|pop_male|pop_female|pop_0|pop_1_4|pop_5_9|pop_1_4|pop_5_9|pop_10_14|pop_15_19|pop_20_24|pop_25_29|pop_30_34|pop_35_39|pop_40_44|pop_45_49|pop_50_54|pop_55_59|pop_60_64|pop_65_69|pop_70_74|pop_75_79|pop_80_84|pop_85|pop_hisp|pop_nonhisp|perc_white|perc_black|perc_native|perc_asian|perc_nonwhite|perc_above65|perc_female|perc_nonhisp|perc_hisp|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|count|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|1378|
+|mean|5662440|4579242|748989|65739|268469|2778397|2884042|77180|308375|387966|308375|387966|394765|396772|398783|399725|411111|415235|412218|391716|358530|310774|263272|221677|180127|142058|101286|90868|784356|4878083|82|12|2|4|18|13|51|91|9|
+|std|6340807|5003283|898678|101764|687838|3128468|3213122|91452|362466|445662|362466|445662|448755|446084|455930|474190|481863|475388|462780|436739|402382|350297|292740|243197|195377|154451|111289|102774|2018499|4655022|14|12|3|10|14|2|1|9|9|
+|min|203937|104778|1890|874|2682|97883|106054|4610|13637|14364|13637|14364|16877|15036|18725|13303|16739|13362|16780|13962|11491|7611|7115|5245|5055|3638|1930|1222|3512|198406|24|0|0|0|1|4|47|51|0|
+|0.5|3872765|2987010|323368|31507|73336|1907604|1965622|53075|212549|269919|212549|269919|273932|270339|280438|278077|283660|285637|283375|266494|236865|200141|172525|150188|122626|95197|69489|59314|185746|3515582|85|8|1|2|15|13|51|95|5|
+|max|39250017|29284600|3667316|773355|6362798|19493361|19756656|598068|2289253|2748888|2289253|2748888|2799010|2834241|2930710|3069878|2965089|2830371|2793165|2702241|2647615|2515467|2173251|1820671|1268331|898262|637038|722333|15280773|23969244|99|66|17|73|76|20|53|100|49|
+
 
 
 
 
 |Variable|  Values|
 | ---         |---------|
-|Year|1990,...1996,1997,.....2017 |
+|Year|1990,...1996,1997,.....2016 |
 |Statename|AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI......|
 |state|01,02,.......56,99|
 
