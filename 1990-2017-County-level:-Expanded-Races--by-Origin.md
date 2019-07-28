@@ -14,7 +14,7 @@
 # Source:
 Downloaded from: https://seer.cancer.gov/popdata/download.html
 # Overview of data:
-The National Cancer Institute's SEER releases US state-level and county-level population estimates for each year from 1969 to 2016. These data represent a modification of the intercensal and Vintage 2016 annual time series of July 1, county population estimates by age, sex, race, and Hispanic origin produced by the U.S. Census Bureau.
+The National Cancer Institute's SEER releases US state-level and county-level population estimates for each year from 1990 to 2017. These data represent a modification of the intercensal and Vintage 2016 annual time series of July 1, county population estimates by age, sex, race, and Hispanic origin produced by the U.S. Census Bureau.
 # Data Set Information:
 |Columns|	Description|
 |----------|----------------|
