@@ -76,7 +76,7 @@ The National Cancer Institute's SEER releases US state-level and county-level po
 
 |Variable|  Values|
 | ---         |---------|
-|Year|1969,1970,...1976,1977,.....2016 |
+|Year1990,...1996,1997,.....2017 |
 |Statename|AL,AK,AZ,AR,CA,CO,CT,DE,DC,FL,GA,HI,ID,IL,IN,IA,KS,KY,LA,ME,MD,MA,MI......|
 |state|01,02,.......56,99|
 |county|1,3,5,6,7,....999 |
