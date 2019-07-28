@@ -45,7 +45,7 @@ The National Cancer Institute's SEER releases US state-level and county-level po
 |pop_70_74|Population of age between 70 and 74|
 |pop_75_79|Population of age between 75 and 79|
 |pop_80_84|Population of age between 80 and 84|
-|pop_85|Population of age less than 1 year|
+|pop_85|Population of age greater than 85 year|
 |pop_total|Population of total|
 |perc_nonwhite|% nonwhite population|
 |perc_above65|% above65 population|
